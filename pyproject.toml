@@ -1,0 +1,24 @@
+[project]
+name = "snippetci"
+version = "0.1.0"
+description = "Checks that code samples in documentation parse and work"
+requires-python = ">=3.11"
+dependencies = [
+  "tree-sitter>=0.25", "tree-sitter-c-sharp", "tree-sitter-go", "tree-sitter-java",
+  "tree-sitter-javascript", "tree-sitter-php", "tree-sitter-typescript",
+]
+
+[project.optional-dependencies]
+test = ["pytest", "flask"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["snippetci"]
+package-data = { snippetci = ["*.mjs"] }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
