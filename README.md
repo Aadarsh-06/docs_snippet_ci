@@ -65,7 +65,7 @@ Add `--run-samples` to execute hand-written signature samples as well. This runs
 
 [`examples/`](examples) shows them in a Flask app and a Node server.
 
-**Tested so far:** Python, Node and PHP 8.3 pass all nine cases. Go and Java are written but have not been run, because those toolchains were not on the development machine. The GitHub workflow requires all five languages, so its first run will settle that.
+**Tested:** all five versions pass all nine cases in the [GitHub workflow](https://github.com/Aadarsh-06/cashfree_opensource/actions), which fails if any language is missing.
 
 ## How it avoids false alarms
 
